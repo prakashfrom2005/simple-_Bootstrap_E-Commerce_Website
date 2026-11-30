@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - E-Commerce</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">ShopEasy</a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories">Categories</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex ms-lg-3 mt-2 mt-lg-0">
+                    <input class="form-control me-2"
+                           type="search"
+                           placeholder="Search products">
+
+                    <button class="btn btn-light" type="submit">
+                        Search
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Banner -->
+    <div class="container mt-4">
+        <div class="bg-primary text-white text-center p-5 rounded">
+
+            <h1>Welcome to ShopEasy</h1>
+
+            <p class="lead">
+                Find the best products at affordable prices.
+            </p>
+
+            <a href="#products" class="btn btn-warning">
+                Shop Now
+            </a>
+
+        </div>
+    </div>
+
+
+    <!-- Categories -->
+    <div class="container mt-5" id="categories">
+
+        <h2 class="text-center mb-4">Our Categories</h2>
+
+        <div class="row text-center g-3">
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white p-4 shadow-sm rounded">
+                    <h5>Electronics</h5>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white p-4 shadow-sm rounded">
+                    <h5>Fashion</h5>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white p-4 shadow-sm rounded">
+                    <h5>Accessories</h5>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white p-4 shadow-sm rounded">
+                    <h5>Footwear</h5>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Products -->
+    <div class="container mt-5" id="products">
+
+        <h2 class="text-center mb-4">Featured Products</h2>
+
+        <div class="row g-4">
+
+            <!-- Product 1 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                         class="card-img-top"
+                         alt="Headphones">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">Headphones</h5>
+
+                        <p class="card-text text-muted">
+                            High quality wireless headphones.
+                        </p>
+
+                        <h5 class="text-primary">₹1,499</h5>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            Add to Cart
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                         class="card-img-top"
+                         alt="Watch">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">Smart Watch</h5>
+
+                        <p class="card-text text-muted">
+                            Stylish watch with smart features.
+                        </p>
+
+                        <h5 class="text-primary">₹2,499</h5>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            Add to Cart
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                         class="card-img-top"
+                         alt="Shoes">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">Sports Shoes</h5>
+
+                        <p class="card-text text-muted">
+                            Comfortable shoes for daily use.
+                        </p>
+
+                        <h5 class="text-primary">₹1,999</h5>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            Add to Cart
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=500"
+                         class="card-img-top"
+                         alt="Chair">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">Modern Chair</h5>
+
+                        <p class="card-text text-muted">
+                            Modern and comfortable chair.
+                        </p>
+
+                        <h5 class="text-primary">₹3,499</h5>
+
+                        <a href="#" class="btn btn-primary w-100">
+                            Add to Cart
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Contact -->
+    <div class="container mt-5 mb-5" id="contact">
+
+        <div class="bg-white text-center p-4 shadow-sm rounded">
+
+            <h3>Contact Us</h3>
+
+            <p>Email: support@shopeasy.com</p>
+
+            <p>Phone: +91 9876543210</p>
+
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3">
+
+        <p class="mb-0">
+            © 2026 ShopEasy. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Bootstrap JS for Navbar -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>
